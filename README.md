@@ -147,7 +147,6 @@ https://tayor.github.io/webpage-markdown-converter/privacy.html
 
 ## Known Limits
 
-- Direct Chrome Web Store submission is not automated in this repo.
 - PDF conversion, cloud sync, and bundled local image asset-folder export are not included.
 - Complex single-page apps, authenticated dashboards, infinite-scroll feeds, and pages that render content lazily may produce partial Markdown depending on the DOM available at conversion time.
 - Browser-restricted pages cannot be converted because Chrome blocks script injection there.
