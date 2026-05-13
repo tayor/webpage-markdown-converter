@@ -1,0 +1,7 @@
+node_modules/
+dist/
+release/
+chrome-store/
+verification/
+.DS_Store
+npm-debug.log*

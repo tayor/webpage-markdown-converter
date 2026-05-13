@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" class="popup-page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage Markdown Converter</title>
+    <script type="module" src="/src/popup.ts"></script>
+  </head>
+  <body class="popup-body">
+    <main class="popup-shell" aria-live="polite">
+      <header class="popup-header">
+        <div class="brand"><span class="mark">M</span><span>Webpage Markdown Converter</span></div>
+        <button id="settingsButton" class="ghost icon-button" aria-label="Open settings">⚙</button>
+      </header>
+
+      <div class="popup-scroll">
+        <section>
+          <h1>Convert this page to Markdown</h1>
+          <p class="muted">Local conversion. Page content stays on this device.</p>
+        </section>
+
+        <section class="card page-card">
+          <div class="file-icon" aria-hidden="true">▤</div>
+          <div>
+            <strong id="pageTitle">Detecting page...</strong>
+            <p id="pageUrl" class="muted">Active tab</p>
+          </div>
+          <button id="openTabButton" class="ghost" aria-label="Open current tab">↗</button>
+        </section>
+
+        <section>
+          <h2>Conversion options</h2>
+          <div class="card">
+            <label class="toggle-row">Preserve headings <span class="switch"><input id="preserveHeadings" type="checkbox" checked /><span class="slider"></span></span></label>
+            <label class="toggle-row">Keep links <span class="switch"><input id="keepLinks" type="checkbox" checked /><span class="slider"></span></span></label>
+            <label class="toggle-row">Include images <span class="switch"><input id="includeImages" type="checkbox" checked /><span class="slider"></span></span></label>
+            <label class="toggle-row">Remove ads & clutter <span class="switch"><input id="removeClutter" type="checkbox" checked /><span class="slider"></span></span></label>
+          </div>
+        </section>
+
+        <section>
+          <h2>Quality</h2>
+          <div class="quality-grid" role="radiogroup" aria-label="Markdown quality">
+            <label class="quality-card selected"><input name="quality" type="radio" value="standard" checked /> <strong>Standard</strong><span>Balanced output</span></label>
+            <label class="quality-card"><input name="quality" type="radio" value="clean" /> <strong>Clean prose</strong><span>More readable flow</span></label>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <h2>Preview</h2>
+            <span id="metrics" class="muted">Ready</span>
+          </div>
+          <pre id="preview" class="preview-code">Click Convert to Markdown to generate a local preview.</pre>
+        </section>
+      </div>
+
+      <div class="popup-actions">
+        <button id="convertButton" class="primary wide">✦ Convert to Markdown</button>
+
+        <div class="action-row">
+          <button id="copyButton" disabled>Copy</button>
+          <button id="downloadButton" disabled>Download .md</button>
+          <button id="editorButton" disabled>Open editor</button>
+        </div>
+
+        <footer class="popup-footer"><span><span class="status-dot"></span> <span id="status">Ready</span></span><span>Local processing</span></footer>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage Markdown Converter Settings</title>
+    <script type="module" src="/src/settings.ts"></script>
+  </head>
+  <body>
+    <main class="settings-shell">
+      <aside class="settings-nav">
+        <div class="brand"><span class="mark">M</span><span>Webpage Markdown Converter</span></div>
+        <nav aria-label="Settings sections">
+          <a class="active" href="#general">⚙ General</a>
+          <a href="#conversion">↻ Conversion</a>
+          <a href="#shortcuts">⌨ Shortcuts</a>
+          <a href="#privacy">◇ Privacy</a>
+          <a href="#appearance">◐ Appearance</a>
+          <a href="#advanced">☷ Advanced</a>
+        </nav>
+        <section class="card version-card">
+          <span class="mark">M</span>
+          <div><strong>Webpage Markdown Converter</strong><p class="muted">Local extension<br />v0.1.0</p></div>
+        </section>
+      </aside>
+
+      <section class="settings-main">
+        <header>
+          <h1>Settings</h1>
+          <p class="muted">Configure Webpage Markdown Converter to fit your workflow.</p>
+        </header>
+
+        <section id="general" class="card settings-card">
+          <h2>Conversion defaults</h2>
+          <div class="setting-row">
+            <div><strong>Default Markdown style</strong><p class="muted">Choose the preferred output style for new conversions.</p></div>
+            <select id="defaultMarkdownStyle" class="select"><option value="standard">Standard</option><option value="clean">Clean prose</option></select>
+          </div>
+          <label class="setting-row"><span><strong>Auto-convert on save</strong><small>Automatically convert the page when saving.</small></span><span class="switch"><input id="autoConvertOnSave" type="checkbox" /><span class="slider"></span></span></label>
+          <label class="setting-row"><span><strong>Strip tracking links</strong><small>Remove common tracking parameters from URLs.</small></span><span class="switch"><input id="stripTrackingLinks" type="checkbox" /><span class="slider"></span></span></label>
+          <label class="setting-row"><span><strong>Include images</strong><small>Preserve useful content images in Markdown.</small></span><span class="switch"><input id="includeImages" type="checkbox" /><span class="slider"></span></span></label>
+          <div class="setting-row">
+            <div><strong>Code block handling</strong><p class="muted">Preserve code blocks with language detection.</p></div>
+            <select id="codeBlockHandling" class="select"><option value="preserve">Preserve language</option><option value="plain">Plain code blocks</option></select>
+          </div>
+          <div class="setting-row">
+            <div><strong>Filename pattern</strong><p class="muted">Supports title, date, domain, slug, and author tokens.</p></div>
+            <input id="filenamePattern" class="field" />
+          </div>
+        </section>
+
+        <section id="conversion" class="card settings-card">
+          <h2>Automation</h2>
+          <label class="setting-row"><span><strong>Auto-tag new pages</strong><small>Attach local tags based on detected page content.</small></span><span class="switch"><input id="autoTagNewPages" type="checkbox" /><span class="slider"></span></span></label>
+          <label class="setting-row"><span><strong>Smart cleanup</strong><small>Remove ads, popups, and unnecessary elements.</small></span><span class="switch"><input id="smartCleanup" type="checkbox" /><span class="slider"></span></span></label>
+          <label class="setting-row"><span><strong>Deduplicate content</strong><small>Avoid saving duplicate or near-duplicate blocks.</small></span><span class="switch"><input id="deduplicateContent" type="checkbox" /><span class="slider"></span></span></label>
+        </section>
+
+        <section id="shortcuts" class="card settings-card">
+          <h2>Shortcuts</h2>
+          <div class="shortcut-row"><span>Convert current page</span><kbd>Ctrl/Cmd</kbd><kbd>Shift</kbd><kbd>M</kbd></div>
+          <div class="shortcut-row"><span>Quick save page</span><kbd>Ctrl/Cmd</kbd><kbd>Shift</kbd><kbd>S</kbd></div>
+          <div class="shortcut-row"><span>Search in editor</span><kbd>Ctrl/Cmd</kbd><kbd>F</kbd></div>
+        </section>
+      </section>
+
+      <aside class="settings-side">
+        <section id="privacy" class="card info-card">
+          <h2>Local-first & private</h2>
+          <p>Webpage Markdown Converter works in your browser. Core conversion does not send page content to external services and no account is required.</p>
+        </section>
+        <section class="card settings-card">
+          <h2>Default export</h2>
+          <label>Output folder<input id="outputFolder" class="field" /></label>
+          <label>Markdown style<select id="exportStyle" class="select"><option value="standard">Standard</option><option value="clean">Clean prose</option></select></label>
+        </section>
+        <section class="card settings-card">
+          <h2>Quick actions</h2>
+          <button id="openPanel">Open extension panel</button>
+          <button id="convertPage">Convert current page</button>
+          <button id="showShortcuts">Show keyboard shortcuts</button>
+        </section>
+        <section id="appearance" class="card settings-card">
+          <h2>Appearance</h2>
+          <select id="appearanceSelect" class="select"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select>
+        </section>
+        <section id="advanced" class="card settings-card">
+          <h2>Advanced</h2>
+          <p class="muted">Diagnostics stay local. Production permissions are limited to active tab, scripting, storage, and downloads.</p>
+        </section>
+        <p id="saveStatus" class="muted">Ready</p>
+      </aside>
+    </main>
+  </body>
+</html>

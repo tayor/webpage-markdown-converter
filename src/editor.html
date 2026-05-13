@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage Markdown Converter Editor</title>
+    <script type="module" src="/src/editor.ts"></script>
+  </head>
+  <body>
+    <main class="editor-shell">
+      <header class="app-header">
+        <div class="brand"><span class="mark">M</span><span>Webpage Markdown Converter</span><span class="badge">Local</span></div>
+        <div class="toolbar">
+          <input id="searchInput" class="field search" type="search" placeholder="Search in document..." aria-label="Search in document" />
+          <button id="cleanupButton">✦ Cleanup</button>
+          <button id="copyButton">Copy</button>
+          <button id="saveButton">Save file</button>
+          <button id="exportButton" class="primary">Export Markdown</button>
+          <button id="settingsButton" class="ghost" aria-label="Open settings">⚙</button>
+        </div>
+      </header>
+
+      <section class="editor-grid">
+        <aside class="source-pane panel">
+          <div class="pane-head">
+            <h2>Webpage preview</h2>
+            <span id="sourceMeta" class="muted">Source</span>
+          </div>
+          <article id="sourcePreview" class="source-preview">Open the popup and convert a page to load its source preview.</article>
+          <div class="preview-controls">
+            <button data-width="100%">▣</button>
+            <button data-width="720px">▥</button>
+            <button data-width="390px">▯</button>
+            <span></span>
+            <button id="zoomOut">−</button>
+            <span id="zoomValue">100%</span>
+            <button id="zoomIn">＋</button>
+          </div>
+        </aside>
+
+        <section class="markdown-pane panel">
+          <div class="tabs" role="tablist">
+            <button id="markdownTab" class="tab active" role="tab">Markdown</button>
+            <button id="previewTab" class="tab" role="tab">Preview</button>
+          </div>
+          <div id="editorWrap" class="editor-wrap">
+            <div id="lineNumbers" class="line-numbers">1</div>
+            <textarea id="markdownEditor" class="markdown-editor" spellcheck="false" aria-label="Markdown editor"></textarea>
+          </div>
+          <article id="renderedPreview" class="rendered-preview" hidden></article>
+          <div class="bottom-grid">
+            <section class="card summary-card">
+              <h3>Conversion summary</h3>
+              <div class="metric-grid">
+                <div><strong id="wordCount">0</strong><span>Words</span></div>
+                <div><strong id="readingTime">0 min</strong><span>Reading time</span></div>
+                <div><strong id="headingCount">0</strong><span>Headings</span></div>
+                <div><strong id="imageCount">0</strong><span>Images</span></div>
+              </div>
+            </section>
+            <section class="card next-card">
+              <h3>What's next?</h3>
+              <div class="next-actions">
+                <button id="copyButton2">Copy</button>
+                <button id="downloadButton">Download .md</button>
+                <button id="openFolderButton">Open folder</button>
+                <button id="saveButton2">Save file</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </section>
+
+      <footer class="editor-footer"><span><span class="status-dot"></span> <span id="status">Ready</span></span><span id="footerMetrics">Local mode</span><span>Auto-save on</span></footer>
+    </main>
+  </body>
+</html>

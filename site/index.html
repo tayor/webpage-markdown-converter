@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Webpage Markdown Converter</title>
+    <meta
+      name="description"
+      content="A local-first Chrome extension for converting webpages into clean Markdown without external services."
+    >
+    <link rel="icon" href="./icon128.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body class="home-page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Webpage Markdown Converter home">
+        <img src="./icon128.png" alt="" width="46" height="46">
+        <span>Webpage Markdown Converter</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="./privacy.html">Policy</a>
+        <a class="nav-external" href="https://github.com/tayor/webpage-markdown-converter">
+          GitHub
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8"></path>
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 19 6v5c0 4.4-2.8 8.5-7 10-4.2-1.5-7-5.6-7-10V6l7-3Z"></path>
+              <path d="m9 12 2 2 4-5"></path>
+            </svg>
+            Local-first Chrome extension
+          </p>
+          <h1 id="hero-title">Convert webpages into clean Markdown.</h1>
+          <p class="hero-lede">
+            Save articles, documentation, research pages, and reference material as portable
+            .md files directly from your browser.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="https://github.com/tayor/webpage-markdown-converter">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.55.1.75-.23.75-.53v-2c-3.05.66-3.7-1.3-3.7-1.3-.5-1.25-1.2-1.58-1.2-1.58-.98-.67.08-.66.08-.66 1.08.08 1.65 1.12 1.65 1.12.96 1.64 2.52 1.17 3.13.9.1-.7.38-1.17.68-1.44-2.43-.28-4.98-1.22-4.98-5.42 0-1.2.43-2.18 1.12-2.95-.12-.27-.5-1.4.1-2.9 0 0 .92-.3 3.02 1.12a10.4 10.4 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.5.22 2.63.1 2.9.7.77 1.12 1.75 1.12 2.95 0 4.22-2.56 5.14-5 5.42.4.34.74 1 .74 2.02v2.88c0 .3.2.64.76.53A11.1 11.1 0 0 0 12 .9Z"></path>
+              </svg>
+              View source
+            </a>
+            <a class="button secondary" href="./privacy.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3 19 6v5c0 4.4-2.8 8.5-7 10-4.2-1.5-7-5.6-7-10V6l7-3Z"></path>
+                <path d="m9 12 2 2 4-5"></path>
+              </svg>
+              Privacy policy
+            </a>
+          </div>
+        </div>
+
+        <div class="browser-demo" aria-label="Markdown conversion preview">
+          <div class="browser-bar">
+            <div class="traffic-lights" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="browser-controls" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"></path></svg>
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg>
+            </div>
+            <div class="url-pill" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M7 11h10v9H7z"></path></svg>
+              example.com/research-notes
+            </div>
+            <div class="browser-menu" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 2.5 5 5.5.8-4 3.9 1 5.5-5-2.7-5 2.7 1-5.5-4-3.9 5.5-.8L12 3Z"></path></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 8h.01M12 12h.01M12 16h.01"></path></svg>
+            </div>
+          </div>
+          <div class="demo-grid">
+            <article class="webpage-preview">
+              <p class="preview-label blue">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z"></path>
+                  <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+                </svg>
+                Webpage
+              </p>
+              <h2>Research Notes</h2>
+              <div class="skeleton title"></div>
+              <p>A collection of notes and takeaways from recent reading and research.</p>
+              <div class="image-card" aria-hidden="true">
+                <span class="sun"></span>
+                <span class="mountain one"></span>
+                <span class="mountain two"></span>
+              </div>
+              <ul>
+                <li>Reader-friendly cleanup</li>
+                <li>Tracking parameter removal</li>
+                <li>Configurable image handling</li>
+              </ul>
+              <div class="skeleton long"></div>
+              <div class="skeleton short"></div>
+            </article>
+
+            <div class="convert-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </div>
+
+            <article class="markdown-preview">
+              <p class="preview-label purple">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4"></path>
+                </svg>
+                Markdown
+              </p>
+              <div class="code-sheet">
+                <ol aria-label="Converted Markdown sample">
+                  <li><span class="md-heading"># Research Notes</span></li>
+                  <li></li>
+                  <li>A collection of notes and takeaways</li>
+                  <li>from recent reading and research.</li>
+                  <li></li>
+                  <li><span class="md-accent">-</span> Reader-friendly cleanup</li>
+                  <li><span class="md-accent">-</span> Tracking parameter removal</li>
+                  <li><span class="md-accent">-</span> Configurable image handling</li>
+                  <li></li>
+                  <li>---</li>
+                  <li><em>_Captured with Webpage Markdown</em></li>
+                  <li><em>Converter._</em></li>
+                </ol>
+                <span class="local-badge">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3 19 6v5c0 4.4-2.8 8.5-7 10-4.2-1.5-7-5.6-7-10V6l7-3Z"></path>
+                    <path d="m9 12 2 2 4-5"></path>
+                  </svg>
+                  Local conversion
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workflow" id="features" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow text-only">Workflow</p>
+          <h2 id="features-title">Built for quick capture and careful editing.</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <span class="feature-icon blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16v14H4z"></path>
+                <path d="M4 9h16"></path>
+                <path d="M8 5v4"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Convert the active tab</h3>
+              <p>Turn the current webpage into clean, structured Markdown in one click.</p>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon purple">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m14 5 5 5L8 21H3v-5L14 5Z"></path>
+                <path d="m12 7 5 5"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Edit with context</h3>
+              <p>Review and tweak the Markdown with a live preview to ensure accuracy.</p>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon green">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12"></path>
+                <path d="m7 10 5 5 5-5"></path>
+                <path d="M5 20h14"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Copy or download</h3>
+              <p>Copy to clipboard or download a .md file to save and share anywhere.</p>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon orange">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+                <path d="M8 4v4M16 10v4M11 16v4"></path>
+              </svg>
+            </span>
+            <div>
+              <h3>Tune defaults</h3>
+              <p>Configure cleanup, image handling, and other defaults to match your workflow.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="privacy-band" id="privacy" aria-labelledby="privacy-title">
+        <div class="privacy-copy">
+          <p class="eyebrow text-only">Privacy-first by design</p>
+          <h2 id="privacy-title">No account. No analytics. No external API calls.</h2>
+          <p>
+            Everything runs locally in your browser. Your content never leaves your device,
+            and we do not collect, track, or transmit any data.
+          </p>
+        </div>
+        <dl class="privacy-list">
+          <div>
+            <span class="privacy-icon blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3 19 6v5c0 4.4-2.8 8.5-7 10-4.2-1.5-7-5.6-7-10V6l7-3Z"></path>
+                <path d="m9 12 2 2 4-5"></path>
+              </svg>
+            </span>
+            <dt>Permissions</dt>
+            <dd>Requests only the minimum permissions required to convert and save content.</dd>
+          </div>
+          <div>
+            <span class="privacy-icon purple">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 7c0-2 12-2 12 0v10c0 2-12 2-12 0V7Z"></path>
+                <path d="M6 7c0 2 12 2 12 0M6 12c0 2 12 2 12 0"></path>
+              </svg>
+            </span>
+            <dt>Local storage</dt>
+            <dd>Settings and defaults are stored locally in your browser, never in the cloud.</dd>
+          </div>
+          <div>
+            <span class="privacy-icon green">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 11V8a5 5 0 0 1 10 0v3"></path>
+                <path d="M5 11h14v10H5z"></path>
+              </svg>
+            </span>
+            <dt>Data use</dt>
+            <dd>No analytics, no telemetry, no external API calls, ever.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="policy-cta" aria-labelledby="submission-title">
+        <div class="store-icon" aria-hidden="true">
+          <img src="./icon128.png" alt="">
+        </div>
+        <div>
+          <p class="eyebrow text-only">Chrome Web Store</p>
+          <h2 id="submission-title">Public policy URL for review.</h2>
+          <p>Review our privacy policy anytime via the public URL below.</p>
+        </div>
+        <a class="text-link" href="./privacy.html">
+          Open the privacy policy
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8"></path>
+          </svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"></path>
+          </svg>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="./">
+        <img src="./icon128.png" alt="" width="32" height="32">
+        <span>Webpage Markdown Converter</span>
+      </a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="https://github.com/tayor/webpage-markdown-converter/issues">Support</a>
+      <small>&copy; 2024 Webpage Markdown Converter. All rights reserved.</small>
+    </footer>
+  </body>
+</html>
